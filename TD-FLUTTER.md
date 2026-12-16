@@ -1,8 +1,8 @@
 # TD Flutter : Boutique
 
 - **Nom Prénom** : TOURE CHEICK OUMAR
-- **Binôme** : [Désolé Monsieu pas de Binome]
-- **Groupe + Filière** : [Groupe 3] - [MIAGE ]
+- **Binôme** : [Boukary Konan Jeremie Patrick]
+- **Groupe + Filière** : [Groupe 3 et Groupe 1] - [MIAGE ]
 - **Application** : Boutique (Flutter, API fakestoreapi.com, GetX)
 
 ## Fonctionnalités
