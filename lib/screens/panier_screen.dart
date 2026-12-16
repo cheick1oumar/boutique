@@ -58,7 +58,7 @@ class PanierScreen extends StatelessWidget {
                           ),
                           IconButton(
                             icon: const Icon(Icons.remove_circle_outline),
-                            onPressed: () => panier.diminuer(p),
+                            onPressed: () => panier.retirer(p),
                           ),
                           Text('${ligne.quantite}'),
                           IconButton(
@@ -67,7 +67,7 @@ class PanierScreen extends StatelessWidget {
                           ),
                           IconButton(
                             icon: const Icon(Icons.delete_outline),
-                            onPressed: () => panier.retirer(p),
+                            onPressed: () => panier.supprimer(p),
                           ),
                         ],
                       ),
@@ -108,7 +108,7 @@ class PanierScreen extends StatelessWidget {
                               Get.snackbar('Commande', 'Commande validée',
                                   snackPosition: SnackPosition.BOTTOM);
                             },
-                            child: const Text('Valider'),
+                            child: const Text('Commander'),
                           ),
                         ),
                       ],

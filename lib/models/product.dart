@@ -30,4 +30,15 @@ class Product {
       rate: (rating?['rate'] as num?)?.toDouble() ?? 0,
     );
   }
+
+  /// Objet Dart -> JSON (utilisé pour sauvegarder le panier)
+  Map<String, dynamic> toJson() => {
+        'id': id,
+        'title': title,
+        'price': price,
+        'description': description,
+        'category': category,
+        'image': image,
+        'rating': {'rate': rate},
+      };
 }
